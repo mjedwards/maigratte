@@ -1,0 +1,2 @@
+DEFAULT_TECHNICAL_TAG = "other"
+DEFAULT_INTENT_TAG = "skim"
